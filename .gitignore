@@ -1,0 +1,24 @@
+.DS_Store
+node_modules/
+vendor/
+.env
+local-xdebuginfo.php
+
+/wp-admin/
+/wp-includes/
+/xmlrpc.php
+/license.txt
+/readme.html
+/.htaccess
+/wp-*.php
+/index.php
+
+# wp-content: ignore everything...
+/wp-content/*
+!/wp-content/themes/
+/wp-content/themes/*
+
+!/wp-content/themes/garcia-dev/**
+!/wp-content/themes/garcia-dev/
+/wp-content/themes/garcia-dev/build/
+/wp-content/themes/garcia-dev/node_modules/

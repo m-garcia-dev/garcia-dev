@@ -1,0 +1,13 @@
+{
+    "name": "garcia-dev",
+    "private": true,
+    "version": "0.1.0",
+    "devDependencies": {
+        "@wordpress/scripts": "^31.4.0"
+    },
+    "scripts": {
+        "start": "wp-scripts start",
+        "build": "wp-scripts build",
+        "lint": "wp-scripts lint"
+    }
+}

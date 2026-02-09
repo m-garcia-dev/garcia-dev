@@ -1,0 +1,39 @@
+<?php
+
+/**
+ * Enqueue theme assets
+ */
+function garcia_dev_enqueue_assets() {
+
+	$asset = include get_theme_file_path( 'build/index.asset.php' );
+
+    wp_enqueue_style(
+        'garcia-dev-style',
+        get_theme_file_uri( 'build/style-index.css' ),
+        [],
+        $asset['version']
+    );
+
+    wp_enqueue_script(
+        'garcia-dev-script',
+        get_theme_file_uri( 'build/index.js' ),
+        $asset['dependencies'],
+        $asset['version'],
+        true // load in footer
+    );
+
+}
+add_action( 'wp_enqueue_scripts', 'garcia_dev_enqueue_assets' );
+
+/**
+ * Remove default WordPress front-end assets.
+ */
+function garcia_dev_cleanup_wp_defaults() {
+
+	remove_action( 'wp_head', 'print_emoji_detection_script', 7 );
+	remove_action( 'wp_print_styles', 'print_emoji_styles' );
+	remove_action( 'admin_print_scripts', 'print_emoji_detection_script' );
+	remove_action( 'admin_print_styles', 'print_emoji_styles' );
+
+}
+add_action( 'init', 'garcia_dev_cleanup_wp_defaults' );
