@@ -81,6 +81,8 @@
         "color": {
             "defaultPalette": false,
             "custom": true,
+            "defaultGradients": false,
+            "customGradient": true,
             "palette": [
                 {
                     "name": "Background",
@@ -147,7 +149,12 @@
                 {
                     "name": "Dark Depth",
                     "slug": "dark-depth",
-                    "gradient": "linear-gradient(180deg,#0b1220 0%,#0f1a2b 55%,#0b1220 100%)"
+                    "gradient": "radial-gradient(ellipse at bottom right, rgba(34,197,94,0.04) 0%, rgba(15,23,42,0.88) 40%, rgba(15,23,42,1) 75%)"
+                },
+                {
+                    "name": "Dark Depth Alt",
+                    "slug": "dark-depth-alt",
+                    "gradient": "radial-gradient(ellipse at bottom left, rgba(34,197,94,0.04) 0%, rgba(15,23,42,0.88) 40%, rgba(15,23,42,1) 75%)"
                 }
             ]
         },
