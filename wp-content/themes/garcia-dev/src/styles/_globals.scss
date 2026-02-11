@@ -1,16 +1,50 @@
 #site-frame {
-    padding:0 1.5rem;
+    padding:0 1.5rem 2rem 1.5rem;
     background: var(--wp--preset--color--surface-dark);
     @media (max-width: 1024px) {
         padding: 0;
-
     }
 }
 
+h3 strong,
 h1 strong {
     font-weight:750;
     background: var(--wp--preset--gradient--alt-color-gradient);
     background-clip: text;
     -webkit-background-clip: text;
     color: transparent;
+}
+
+.badge {
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    color:var(--wp--preset--color--primary);
+    background-color: rgba(37, 99, 235, 0.1);
+    width: fit-content;
+    line-height:1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+a.badge {
+    transition: var(--wp--custom--transition--main);
+    width:1.5rem;
+    height:1.5rem;
+    color:#fff;
+    border:1px solid var(--wp--preset--color--light-trans-10);
+    background-color: rgba(0,0,0, 0.02);
+    box-shadow:var(--wp--preset--shadow--deep-dark);
+    &:hover {
+        background-color: var(--wp--preset--color--primary);
+    }
+}
+
+/* Equal Height Cards under Experience Section */
+#contact .wp-block-columns>.wp-block-column,
+#experience .wp-block-columns>.wp-block-column {
+    display: flex;
+    .card {
+        flex: 1;
+    }
 }

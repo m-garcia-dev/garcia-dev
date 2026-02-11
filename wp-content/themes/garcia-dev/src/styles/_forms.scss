@@ -1,0 +1,46 @@
+#footer-contact {
+    * {
+        box-sizing: border-box;
+    }
+
+    .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: var(--wp--preset--spacing--xs);
+    }
+
+    label {
+        color:var(--wp--preset--color--surface);
+        font-size: var(--wp--preset--font-size--x-small);
+    }
+
+    input,
+    textarea {
+        font-family: inherit;
+        color:var(--wp--preset--color--surface);
+        width: 100%;
+        padding: 0.75rem 1rem;
+        border-radius: 0.75rem;
+        border: 1px solid var(--wp--preset--color--light-trans-10);
+        background: rgba(255, 255, 255, 0.03);
+        font-size: var(--wp--preset--font-size--small);
+        transition: border 0.2s ease, box-shadow 0.2s ease;
+        margin-bottom: 1.4rem;
+
+        &::placeholder {
+            color:var(--wp--preset--color--muted-foreground);
+        }
+
+        &:focus {
+            outline: none;
+            border-color: var(--wp--preset--color--primary);
+            box-shadow: 0 0 0 1px var(--wp--preset--color--primary);
+        }
+    }
+
+    button {
+        margin-top:0.5rem;
+        width:100%;
+    }
+
+}

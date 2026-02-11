@@ -12,9 +12,9 @@
             left: 0;
             right: 0;
             bottom: 0;
-            background: var(--wp--preset--gradient--primary-gradient-hover);
+            background: var(--wp--preset--color--primary);
             opacity: 0;
-            transition: opacity 250ms ease;
+            transition: var(--wp--custom--transition--main);
             z-index: -1;
             border-radius: inherit;
         }
@@ -22,5 +22,42 @@
         &:hover::after {
             opacity: 1;
         }
+    }
+}
+
+#footer-contact button {
+    transition: var(--wp--custom--transition--main);
+    cursor: pointer;
+    color: var(--wp--preset--color--surface);
+    background: var(--wp--preset--gradient--primary-gradient);
+    font-size: var(--wp--preset--font-size--small);
+    font-weight: 550;
+    border-radius: 1rem;
+    border: none;
+    padding: 1rem 2rem;
+    box-shadow: var(--wp--preset--shadow--primary-glow);
+    position: relative;
+    z-index: 1;
+
+    &:hover {
+        box-shadow: 0 20px 40px rgba(37, 99, 235, 0.35);
+    }
+
+    &::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background:var(--wp--preset--color--primary);
+        opacity: 0;
+        transition: var(--wp--custom--transition--main);
+        z-index: -1;
+        border-radius: inherit;
+    }
+
+    &:hover::after {
+        opacity: 1;
     }
 }

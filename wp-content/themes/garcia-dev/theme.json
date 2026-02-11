@@ -7,7 +7,44 @@
 			"wideSize": "1240px"
 		},
 		"spacing": {
-			"units": [ "%", "px", "em", "rem", "vh", "vw" ]
+			"units": [ "%", "px", "em", "rem", "vh", "vw" ],
+            "spacingSizes": [
+                {
+                    "slug": "2xs",
+                    "size": "0.25rem",
+                    "name": "2X-Sm"
+                },
+                {
+                    "slug": "xs",
+                    "size": "0.5rem",
+                    "name": "X-Sm"
+                },
+                {
+                    "slug": "sm",
+                    "size": "1rem",
+                    "name": "Sm"
+                },
+                {
+                    "slug": "med",
+                    "size": "clamp(1.5rem, 2vw, 2.5rem)",
+                    "name": "Med"
+                },
+                {
+                    "slug": "lg",
+                    "size": "clamp(2rem, 4vw, 4rem)",
+                    "name": "Lg"
+                },
+                {
+                    "slug": "x-lg",
+                    "size": "clamp(3rem, 6vw, 6rem)",
+                    "name": "X-Lg"
+                },
+                {
+                    "slug": "2x-lg",
+                    "size": "clamp(4rem, 8vw, 8rem)",
+                    "name": "2X-Lg"
+                }
+            ]
 		},
 		"typography": {
             "fluid": true,
@@ -64,7 +101,7 @@
                 {
                     "name": "H3",
                     "slug": "heading-3",
-                    "size": "clamp(1.125rem, 1.05rem + 0.4vw, 1.25rem)"
+                    "size": "clamp(1.5rem, 1.1rem + 1vw, 1.875rem)"
                 },
                 {
                     "name": "H4",
@@ -148,6 +185,16 @@
                     "name": "Light Transparency 10",
                     "slug": "light-trans-10",
                     "color": "rgba(226, 232, 240, 0.1)"
+                },
+                {
+                    "name": "Card Background",
+                    "slug": "card-background",
+                    "color": "#1b2437a6"
+                },
+                {
+                    "name": "Card Border",
+                    "slug": "card-border",
+                    "color": "hsla(220,25%,28%,.5)"
                 }
             ],
             "gradients": [
@@ -155,11 +202,6 @@
                     "name": "Primary Gradient",
                     "slug": "primary-gradient",
                     "gradient": "linear-gradient(90deg, hsl(220,60%,45%) 0%, hsl(200,70%,50%) 100%)"
-                },
-                {
-                    "name": "Primary Gradient Hover",
-                    "slug": "primary-gradient-hover",
-                    "gradient": "linear-gradient(90deg, hsl(220, 65%, 55%) 0%, hsl(200, 75%, 60%) 100%)"
                 },
                 {
                     "name": "Alt Color Gradient",
@@ -175,6 +217,11 @@
                     "name": "Dark Depth Alt",
                     "slug": "dark-depth-alt",
                     "gradient": "radial-gradient(ellipse at bottom left, rgba(34,197,94,0.04) 0%, rgba(15,23,42,0.88) 40%, rgba(15,23,42,1) 75%)"
+                },
+                {
+                    "name": "Image Border Gradient",
+                    "slug": "image-border-gradient",
+                    "gradient": "linear-gradient(135deg, #2563eb 0%, rgba(37,99,235,0.5) 50%, transparent 100%)"
                 }
             ]
         },
@@ -189,6 +236,11 @@
                     "name": "Primary Glow",
                     "slug": "primary-glow",
                     "shadow": "0 12px 30px rgba(56,189,248,0.20)"
+                },
+                {
+                    "name": "Deep Dark Shadow",
+                    "slug": "deep-dark",
+                    "shadow":"0 20px 40px hsla(0, 0%, 0%, .25)"
                 }
             ]
         },
@@ -221,6 +273,9 @@
         },
         "elements": {
             "link": {
+                "typography": {
+                    "textDecoration": "none"
+                },
                 "color": {
                     "text": "var(--wp--preset--color--primary)"
                 },
@@ -360,6 +415,12 @@
                         "shadow": "var(--wp--preset--shadow--soft-ui)",
                         "css": "&:hover { border-color: #c0c6cd; box-shadow: 0 15px 40px rgba(15,23,42,0.08); }"
                     }
+                }
+            },
+            "core/separator": {
+                "border": {
+                    "color": "var(--wp--preset--color--light-trans-10)",
+                    "width": "1px"
                 }
             }
         }
