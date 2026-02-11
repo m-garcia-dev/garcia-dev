@@ -1,9 +1,5 @@
 .wp-block-button__link {
-    transition: all 250ms ease-in-out;
-
-    &:hover {
-        transform: scale(1.01);
-    }
+    transition: var(--wp--custom--transition--main);
 
     .wp-block-button:not(.is-style-outline) & {
         position: relative;

@@ -1,0 +1,20 @@
+.wp-block-navigation {
+
+    .wp-block-navigation-item__content {
+        transition: var(--wp--custom--transition--main);
+        &:hover {
+            color: var(--wp--preset--color--surface);
+            background: var(--wp--preset--color--light-trans-10);
+        }
+    }
+
+}
+
+.nav-icon {
+
+    transition: var(--wp--custom--transition--main);
+    &:hover {
+        background: var(--wp--preset--color--light-trans-10);
+    }
+
+}
