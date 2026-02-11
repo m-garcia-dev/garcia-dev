@@ -152,6 +152,11 @@
                     "gradient": "linear-gradient(90deg, hsl(220,60%,45%) 0%, hsl(200,70%,50%) 100%)"
                 },
                 {
+                    "name": "Primary Gradient Hover",
+                    "slug": "primary-gradient-hover",
+                    "gradient": "linear-gradient(90deg, hsl(220, 65%, 55%) 0%, hsl(200, 75%, 60%) 100%)"
+                },
+                {
                     "name": "Alt Color Gradient",
                     "slug": "alt-color-gradient",
                     "gradient": "linear-gradient(90deg, #4f46e5 0%, #0284c7 50%, #059669 100%)"
@@ -266,7 +271,7 @@
                 },
                 "typography": {
                     "fontSize": "var(--wp--preset--font-size--small)",
-                    "fontWeight": "500"
+                    "fontWeight": "550"
                 },
                 "border": {
                     "radius": "1rem",
@@ -282,7 +287,10 @@
                         "left": "2rem"
                     }
                 },
-                "shadow": "var(--wp--preset--shadow--primary-glow)"
+                "shadow": "var(--wp--preset--shadow--primary-glow)",
+                ":hover": {
+                    "shadow": "0 20px 40px rgba(37, 99, 235, 0.35)"
+                }
             }
         },
         "blocks": {
@@ -308,7 +316,8 @@
                             "style": "solid",
                             "color": "var(--wp--preset--color--border-outline)"
                         },
-                        "shadow": "var(--wp--preset--shadow--soft-ui)"
+                        "shadow": "var(--wp--preset--shadow--soft-ui)",
+                        "css": "&:hover { border-color: #c0c6cd; box-shadow: 0 15px 40px rgba(15,23,42,0.08); }"
                     }
                 }
             }
