@@ -41,3 +41,4 @@ add_action( 'init', 'garcia_dev_cleanup_wp_defaults' );
 
 require get_template_directory() . '/inc/post-types.php';
 require get_template_directory() . '/inc/custom-fields.php';
+require get_template_directory() . '/inc/custom-blocks.php';

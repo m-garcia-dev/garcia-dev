@@ -28,24 +28,6 @@ function garcia_dev_register_work_cpt() {
         'show_in_rest' => true,
     ]);
 
-    register_post_meta('work', '_gd_work_subtitle', [
-        'type'         => 'string',
-        'single'       => true,
-        'show_in_rest' => true,
-        'auth_callback'=> function() {
-            return current_user_can('edit_posts');
-        }
-    ]);
-
-    register_post_meta('work', '_gd_work_url', [
-        'type'         => 'string',
-        'single'       => true,
-        'show_in_rest' => true,
-        'auth_callback'=> function() {
-            return current_user_can('edit_posts');
-        }
-    ]);
-
 }
 
 add_action('init', 'garcia_dev_register_work_cpt');
@@ -58,7 +40,7 @@ function garcia_dev_force_work_404( $template ) {
         global $wp_query;
         $wp_query->set_404();
         status_header( 404 );
-        nocache_headers(); // Good practice for 404s
+        nocache_headers();
 
         return get_query_template( '404' );
     }

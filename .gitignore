@@ -23,3 +23,4 @@ local-xdebuginfo.php
 !/wp-content/themes/garcia-dev/
 /wp-content/themes/garcia-dev/build/
 /wp-content/themes/garcia-dev/node_modules/
+wp-content/themes/garcia-dev/.DS_Store
