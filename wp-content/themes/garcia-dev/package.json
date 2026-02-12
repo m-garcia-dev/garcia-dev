@@ -9,5 +9,8 @@
         "start": "wp-scripts start",
         "build": "wp-scripts build",
         "lint": "wp-scripts lint"
+    },
+    "dependencies": {
+        "embla-carousel": "^8.6.0"
     }
 }

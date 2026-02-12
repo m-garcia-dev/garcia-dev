@@ -1,9 +1,29 @@
 #site-frame {
-    padding:0 1.5rem 2rem 1.5rem;
     background: var(--wp--preset--color--surface-dark);
-    @media (max-width: 1024px) {
-        padding: 0;
+    position: relative;
+    overflow: hidden;
+    
+    @media (min-width: 1024px) {
+
+        padding: 0 1.5rem 2rem 1.5rem;
+
+        &:after,
+        &:before {
+            content: '';
+            width: 1.5rem;
+            height: 100%;
+            background: var(--wp--preset--color--surface-dark);
+            position: absolute;
+            top: 0;
+            right: 0;
+            z-index: 99;
+        }
+        &:before {
+            right:auto;
+            left:0;
+        }
     }
+
 }
 
 h3 strong,

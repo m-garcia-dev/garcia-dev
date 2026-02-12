@@ -11,10 +11,26 @@ function garcia_dev_render_work_card() {
 
     ob_start(); ?>
     <a class="work-card" href="<?php echo esc_url($url); ?>" target="_blank" rel="noopener">
-        <h3 class="work-card__title"><?php echo esc_html($title); ?></h3>
-        <?php if ($subtitle) : ?>
-        <p class="work-card__subtitle"><?php echo esc_html($subtitle); ?></p>
+        
+        <?php if ( has_post_thumbnail( $post_id ) ) : ?>
+            <div class="work-card__image">
+                <?php echo get_the_post_thumbnail(
+                    $post_id,
+                    'large',
+                    [
+                        'class' => 'work-card__img',
+                        'loading' => 'lazy'
+                    ]
+                ); ?>
+            </div>
         <?php endif; ?>
+
+        <div class="work-card__description">
+            <h3 class="work-card__description__title"><?php echo esc_html($title); ?></h3>
+            <?php if ($subtitle) : ?>
+            <p class="work-card__description__subtitle"><?php echo esc_html($subtitle); ?></p>
+            <?php endif; ?>
+        </div>
     </a>
     <?php
     return ob_get_clean();
