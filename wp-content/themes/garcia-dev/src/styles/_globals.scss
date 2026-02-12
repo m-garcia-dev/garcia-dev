@@ -40,6 +40,17 @@ a.badge {
     }
 }
 
+#contact::before,
+#experience::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, hsla(200, 85%, 55%, 0.3), transparent);
+}
+
 /* Equal Height Cards under Experience Section */
 #contact .wp-block-columns>.wp-block-column,
 #experience .wp-block-columns>.wp-block-column {
