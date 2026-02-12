@@ -43,5 +43,28 @@ header {
                 background: var(--wp--preset--color--light-trans-10);
             }
         }
+
+        /* Mobile Styles */
+        .wp-block-navigation__responsive-container.is-menu-open {
+            background: var(--wp--preset--color--surface-dark);
+            gap:1rem;
+            
+            .wp-block-navigation-item__content {
+                color:var(--wp--preset--color--muted-foreground);
+                font-size: var(--wp--preset--font-size--medium);
+                border-radius: 100px;
+                padding: 0.8rem 2rem;
+                &.is-active {
+                    color:var(--wp--preset--color--surface);
+                    background: var(--wp--preset--gradient--primary-gradient);
+                    box-shadow: var(--wp--preset--shadow--deep-dark);
+                }
+            }
+
+            .wp-block-navigation__responsive-container-close {
+                color:var(--wp--preset--color--surface);
+            }
+        }
     }
 }
+
