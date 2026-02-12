@@ -26,7 +26,7 @@ function garcia_dev_enqueue_assets() {
 add_action( 'wp_enqueue_scripts', 'garcia_dev_enqueue_assets' );
 
 /**
- * Remove default WordPress front-end assets.
+ * Remove default WordPress front-end assets
  */
 function garcia_dev_cleanup_wp_defaults() {
 
@@ -37,3 +37,7 @@ function garcia_dev_cleanup_wp_defaults() {
 
 }
 add_action( 'init', 'garcia_dev_cleanup_wp_defaults' );
+
+
+require get_template_directory() . '/inc/post-types.php';
+require get_template_directory() . '/inc/custom-fields.php';

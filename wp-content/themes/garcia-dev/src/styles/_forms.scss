@@ -24,7 +24,7 @@
         border: 1px solid var(--wp--preset--color--light-trans-10);
         background: rgba(255, 255, 255, 0.03);
         font-size: var(--wp--preset--font-size--small);
-        transition: border 0.2s ease, box-shadow 0.2s ease;
+        transition: var(--wp--custom--transition--main);
         margin-bottom: 1.4rem;
 
         &::placeholder {
