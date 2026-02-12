@@ -127,11 +127,6 @@
             "customGradient": true,
             "palette": [
                 {
-                    "name": "Background",
-                    "slug": "background",
-                    "color": "#ffffff"
-                },
-                {
                     "name": "Foreground",
                     "slug": "foreground",
                     "color": "#334155"
@@ -147,7 +142,7 @@
                     "color": "#e2e8f0"
                 },
                 {
-                    "name": "Surface",
+                    "name": "White",
                     "slug": "surface",
                     "color": "#ffffff"
                 },
@@ -256,7 +251,7 @@
 	},
     "styles": {
         "color": {
-            "background": "var(--wp--preset--color--background)",
+            "background": "var(--wp--preset--color--surface-dark)",
             "text": "var(--wp--preset--color--foreground)"
         },
         "typography": {
@@ -365,8 +360,8 @@
                 "spacing": {
                     "blockGap": "1rem",
                     "padding": {
-                        "top": "1rem",
-                        "bottom": "1rem"
+                        "top": "0.6rem",
+                        "bottom": "0.6rem"
                     }
                 },
                 "typography": {

@@ -1,7 +1,12 @@
+html {
+    scroll-behavior: smooth;
+}
+
 #site-frame {
     background: var(--wp--preset--color--surface-dark);
     position: relative;
     overflow: hidden;
+    margin-top:0;
     
     @media (min-width: 1024px) {
 
