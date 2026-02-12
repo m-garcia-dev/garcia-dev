@@ -19,7 +19,10 @@ function garcia_dev_enqueue_assets() {
         get_theme_file_uri( 'build/index.js' ),
         $asset['dependencies'],
         $asset['version'],
-        true // load in footer
+        array(
+		'in_footer' => true,
+		'strategy'  => 'defer',
+	)
     );
 
 }
