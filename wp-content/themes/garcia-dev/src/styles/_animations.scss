@@ -1,0 +1,46 @@
+/* Base state */
+.gd-anim {
+    opacity: 0;
+    --gd-delay: 120ms;
+    will-change: opacity, transform;
+}
+
+/* Directional presets */
+.gd-anim.anim-up {
+    transform: translateY(20px);
+}
+
+.gd-anim.anim-up-extra {
+    transform: translateY(60px);
+}
+
+.gd-anim.anim-down {
+    transform: translateY(-40px);
+}
+
+.gd-anim.anim-left {
+    transform: translateX(20px);
+}
+
+.gd-anim.anim-right {
+    transform: translateX(-20px);
+}
+
+/* Visible state */
+.gd-anim.is-in {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    transition:
+        opacity 180ms ease-out var(--gd-delay),
+        transform 850ms cubic-bezier(0.22, 1, 0.36, 1) var(--gd-delay);
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .gd-anim {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+        animation: none !important;
+    }
+}
