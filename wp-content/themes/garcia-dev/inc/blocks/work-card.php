@@ -10,7 +10,8 @@ function garcia_dev_render_work_card() {
     $url      = get_post_meta($post_id, '_gd_work_url', true) ?: get_permalink($post_id);
 
     ob_start(); ?>
-    <a class="work-card gd-anim anim-down" href="<?php echo esc_url($url); ?>" target="_blank" rel="noopener">
+    <div class="gd-anim anim-down">
+    <a class="work-card" href="<?php echo esc_url($url); ?>" target="_blank" rel="noopener">
         
         <?php if ( has_post_thumbnail( $post_id ) ) : ?>
             <div class="work-card__image">
@@ -32,6 +33,7 @@ function garcia_dev_render_work_card() {
             <?php endif; ?>
         </div>
     </a>
+    </div>
     <?php
     return ob_get_clean();
 }
