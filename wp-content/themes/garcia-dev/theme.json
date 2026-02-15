@@ -252,7 +252,7 @@
     "styles": {
         "color": {
             "background": "var(--wp--preset--color--surface-dark)",
-            "text": "var(--wp--preset--color--foreground)"
+            "text": "var(--wp--preset--color--muted-foreground)"
         },
         "typography": {
             "fontFamily": "var(--wp--preset--font-family--inter)",

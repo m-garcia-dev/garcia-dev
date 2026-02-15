@@ -84,3 +84,18 @@ a.badge {
         flex: 1;
     }
 }
+
+@media (max-width: 1024px) {
+    #about-container {
+        min-height: 600px !important;
+    }
+    .mobile-hide {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .video-hero {
+        display: none;
+    }
+}
