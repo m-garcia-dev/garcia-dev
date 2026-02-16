@@ -17,10 +17,11 @@ function garcia_dev_render_work_card() {
             <div class="work-card__image">
                 <?php echo get_the_post_thumbnail(
                     $post_id,
-                    'large',
+                    'work-card-optimized',
                     [
                         'class' => 'work-card__img',
-                        'loading' => 'lazy'
+                        'loading' => 'lazy',
+                        'sizes'   => '(max-width: 768px) 100vw, 540px'
                     ]
                 ); ?>
             </div>

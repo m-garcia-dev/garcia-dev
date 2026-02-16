@@ -41,6 +41,11 @@ function garcia_dev_cleanup_wp_defaults() {
 }
 add_action( 'init', 'garcia_dev_cleanup_wp_defaults' );
 
+add_action('after_setup_theme', function () {
+    add_image_size( 'work-card-optimized', 540, 540, true );
+    add_image_size( 'work-card-retina', 800, 800, true );
+});
+
 
 require get_template_directory() . '/inc/post-types.php';
 require get_template_directory() . '/inc/custom-fields.php';
