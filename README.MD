@@ -1,4 +1,4 @@
-# garcia-dev
+# garcia-dev.com
 
 Personal website for Michael Garcia, built with WordPress Full Site Editing (FSE).
 
