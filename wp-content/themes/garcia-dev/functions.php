@@ -50,3 +50,4 @@ add_action('after_setup_theme', function () {
 require get_template_directory() . '/inc/post-types.php';
 require get_template_directory() . '/inc/custom-fields.php';
 require get_template_directory() . '/inc/custom-blocks.php';
+require get_template_directory() . '/inc/animations-helpers.php';

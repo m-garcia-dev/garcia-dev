@@ -10,13 +10,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const groups = document.querySelectorAll('.gd-anim-group');
     const allAnim = document.querySelectorAll('.gd-anim');
 
-    // Build a Set of all anim elements that live inside a group
     const groupedChildren = new Set();
     groups.forEach(group => {
         group.querySelectorAll('.gd-anim').forEach(el => groupedChildren.add(el));
     });
 
-    // Anything animated but not inside a group is "solo"
     const soloElements = Array.from(allAnim).filter(el => !groupedChildren.has(el));
 
     const showElement = (el, delayMs) => {
@@ -34,12 +32,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const groupObserver = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (!entry.isIntersecting) return;
-
             const children = entry.target.querySelectorAll('.gd-anim');
             children.forEach((child, index) => {
                 showElement(child, BASE_DELAY + (index * STAGGER));
             });
-
             groupObserver.unobserve(entry.target);
         });
     }, OBSERVER_OPTIONS);
@@ -47,7 +43,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const soloObserver = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (!entry.isIntersecting) return;
-
             showElement(entry.target);
             soloObserver.unobserve(entry.target);
         });
@@ -55,4 +50,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
     groups.forEach(group => groupObserver.observe(group));
     soloElements.forEach(el => soloObserver.observe(el));
+
+    // Fix for LCP Issues on loading for Hero section only
+    const heroElements = document.querySelectorAll('#about .gd-anim');
+
+    heroElements.forEach((el, index) => {
+        // We use requestAnimationFrame simply to ensure the 
+        // "transparent" state is painted before the "color" state triggers.
+        requestAnimationFrame(() => {
+            showElement(el, 50 + (index * 60));
+        });
+    });
 });

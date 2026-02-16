@@ -1,46 +1,82 @@
-/* Base state */
+/* Accessibility Fallback*/
+.no-js .gd-anim,
+html:not(.js-enabled) .gd-anim {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    transition: none !important;
+}
+
 .gd-anim {
-    opacity: 0;
     --gd-delay: 120ms;
-    will-change: opacity, transform;
-}
+    opacity: 0;
+    transform: translate(0);
+    will-change: transform, opacity, color, filter;
 
-/* Directional presets */
-.gd-anim.anim-up {
-    transform: translateY(20px);
-}
+    .js-enabled &:not(.is-in) {
 
-.gd-anim.anim-up-extra {
-    transform: translateY(60px);
-}
+        // Elements outside the hero are truly hidden
+        &:not(#about-container .gd-anim) {
+            opacity: 0;
+        }
 
-.gd-anim.anim-down {
-    transform: translateY(-40px);
-}
+        #about-container & {
+            opacity: 1;
+            color: transparent;
 
-.gd-anim.anim-left {
-    transform: translateX(20px);
-}
+            strong {
+                color: transparent;
+                filter: opacity(0);
+            }
+        }
 
-.gd-anim.anim-right {
-    transform: translateX(-20px);
-}
+        &.anim-up {
+            transform: translateY(20px);
+        }
 
-/* Visible state */
-.gd-anim.is-in {
-    opacity: 1;
-    transform: translate3d(0, 0, 0);
-    transition:
-    opacity 180ms ease-out var(--gd-delay),
-    transform 850ms cubic-bezier(0.22, 1, 0.36, 1) var(--gd-delay);
-}
+        &.anim-up-extra {
+            transform: translateY(60px);
+        }
 
-/* Accessibility */
-@media (prefers-reduced-motion: reduce) {
-    .gd-anim {
+        &.anim-down {
+            transform: translateY(-40px);
+        }
+
+        &.anim-left {
+            transform: translateX(20px);
+        }
+
+        &.anim-right {
+            transform: translateX(-20px);
+        }
+    }
+
+    &.is-in {
         opacity: 1 !important;
-        transform: none !important;
-        transition: none !important;
-        animation: none !important;
+        transform: translate3d(0, 0, 0) !important;
+        filter: opacity(1) !important;
+
+        #about-container & {
+            &.wp-block-heading {
+                color: var(--wp--preset--color--surface-dark) !important;
+
+                strong {
+                    color: transparent !important;
+                    background: var(--wp--preset--gradient--alt-color-gradient) !important;
+                    -webkit-background-clip: text !important;
+                    background-clip: text !important;
+                    filter: opacity(1) !important;
+                }
+            }
+
+            &.has-text-color {
+                color: var(--wp--preset--color--foreground) !important;
+            }
+        }
+
+        transition: opacity 400ms ease-out var(--gd-delay),
+        filter 400ms ease-out var(--gd-delay),
+        color 400ms ease-out var(--gd-delay),
+        transform 850ms cubic-bezier(0.22, 1, 0.36, 1) var(--gd-delay);
     }
 }
