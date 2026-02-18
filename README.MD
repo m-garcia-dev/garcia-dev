@@ -6,7 +6,6 @@ Personal website for Michael Garcia, built with WordPress Full Site Editing (FSE
 
 - WordPress (Block Theme / FSE)
 - Asset bundling via `@wordpress/scripts`
-- Asset bundling via `@wordpress/scripts`
 - [Embla Carousel for content slider](https://www.embla-carousel.com/)
 - [Formspree contact form handling](https://formspree.io/)
 
